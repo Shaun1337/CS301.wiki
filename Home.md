@@ -30,7 +30,7 @@ My basic contact info:
 
 shaun.hornung@gmail.com
 shornung@edgewood.edu
-Shaun Hornuung (Facebook) (If you go this route you will have the easiest means of contact but please be aware you will be entering an area where I may not always be a business professional)
+Shaun Hornung (Facebook) (If you go this route you will have the easiest means of contact but please be aware you will be entering an area where I may not always be a business professional)
 
 Phone 1-608-228-4245 (Plz send a text first because I typically do not answer mystery callers) 
 
