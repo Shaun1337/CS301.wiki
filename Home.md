@@ -22,7 +22,7 @@ Hello everyone!
 
 This is your QA Shaun Hornung and I just wanted to make a quick announcement regarding my role in this project and my basic contact info should you need to get ahold of me. 
 
-My role as QA requires me to check in with you guys to make sure things are going smoothly and give you an opportunity to voice any concerns you might have. I sent out an email with more detailed information so please reference that when you get a chance. Think of me as someone to communicate with and someone can relay your communication to our Captain. 
+My role as QA requires me to check in with you guys to make sure things are going smoothly and give you an opportunity to voice any concerns you might have. I sent out an email with more detailed information so please reference that when you get a chance. Think of me as someone to communicate with and someone that can relay your communication to our Captain. 
 
 While I am very busy as a student and a worker, please don't hesitate to contact me if a concern arises and I will try to address that concern as fast as I can. 
 
