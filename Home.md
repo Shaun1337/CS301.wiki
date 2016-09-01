@@ -1,3 +1,17 @@
+Hello! Good news!
+
+Shaun and I met with the professor today, and we got complete clarification on what is expected of the proposal, and whole project in general. For the proposal part only Shaun and I need to worry about the proposal it self. ﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿The due date is still set for next Wednesday, but only Shaun H and I need to worry about writing the proposal.
+It turns out that the funding we need is indeed needed for costs for the project, but not in the way we though. It turns out that Shaun and I must schedule interviews with members of the Madison police force, fire department, and emergency medical community. The costs for the project will go towards fuel costs, and food costs for the interview process. It is the job of Shaun H and I to personally get in contact with these individuals, and set up interviews in -person, and he wants us to do it in a professional context, so we must conduct these interviews in coffee shops/their offices. We originally though each developer team had to come with with individual proposals, but that is not the case anymore. 
+Don't worry about the the rest of the proposal or the due date,  for this portion of the project only Shaun and I need to do any actual work. However; we do encourage everyone to give us questions to ask these professionals in regards to the emergency response app.
+The basis emergency response app is that it would be a smart phone application, and how it could be used to increase the efficiency of the application. the idea that Shaun and I came up with is that the app will be "connected" with a cities civil emergency services. For example, if someone had our app and they were injured/in an accident/victim of a crime they could request an ambulance/police/firefighter through our app. The main draw of our app is that with the revolution of smart phones, if the situation permitted they can take a picture of their injury/problem, which will give the emergency responders an actual image of what to expect upon arrival. Another draw of it is that you can request what type of services are needed, if you were injured in a crime you can use the app to request an ambulance, and police presence.
+I hope this information makes everyone feel better about what is expected of the project. As of right now the development teams will not have an actual coding work to do until the interviews are completed, which could take up to a month. Shaun and I are responsible for the footwork in this phase, so everyone else can use this time focusing on your other work! :)
+
+
+Shaun Durrani
+Systems Analyst
+
+--------
+
 For the proposal I would like to set a tentative due date of next Wednesday(Sept 7th) for when I present the proposal. I will only need one day to get everything together, so if I receive each developers input by Monday night(Sept 5th), I will have the proposal written up, and ready to be presented to the instructor at the beginning of class Wednesday no problem. I will be in active communication with our professor during the entire process so I can give clear instructions to everyone. Shaun H will be sending out an e-mail to everyone asking for our schedules, and when the best time for in-person collaboration will be. We will be using Google Docs, and Google Calendar so we can plan meetings, correspondence, and share documents.
 
 I hope everyone has a great rest of their day!
